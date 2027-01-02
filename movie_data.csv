@@ -1,0 +1,7 @@
+Genre,Language,Rating,Duration,Liked
+Action,Tamil,High,Long,Yes
+Action,English,High,Short,Yes
+Comedy,Tamil,Low,Long,No
+Action,Hindi,High,Long,Yes
+Horror,English,Low,Short,No
+Action,Tamil,High,Short,Yes
